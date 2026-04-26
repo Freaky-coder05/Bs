@@ -26,11 +26,11 @@ executor = ThreadPoolExecutor(max_workers=4)
 # ===================== CONFIG =====================
 API_ID = 24435985
 API_HASH = "0fec896446625478537e43906a4829f8"
-BOT_TOKEN = "7662286847:AAGxeoaNdaxab-y2lwy1jEP8hpGEZNjpqdg"
+BOT_TOKEN = "7837694944:AAHnWyCDI_6Um1Na2Gb5f3NTXjtaJsvTbow"
 
-OWNER_ID = 6299192020
-BOT_USERNAME = "Awt_cr_bot"
-DUMP_CHANNEL = -1002299104635
+OWNER_ID = [6299192020,6693549185]
+BOT_USERNAME = "jfnfjnwslf_bot"
+DUMP_CHANNEL = -1002415811762
 
 LINKSHORTIFY_API_KEY = "d5df2a373f3d68a2d3c86848dd6aab838e5309a0"
 LINKSHORTIFY_API_URL = "https://linkshortify.com/api"
