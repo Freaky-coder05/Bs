@@ -53,7 +53,11 @@ cur = db.cursor()
 cur.execute("CREATE TABLE IF NOT EXISTS tokens (user_id INTEGER PRIMARY KEY, count INTEGER DEFAULT 0)")
 cur.execute("CREATE TABLE IF NOT EXISTS admins (user_id INTEGER PRIMARY KEY)")
 cur.execute("CREATE TABLE IF NOT EXISTS verify (user_id INTEGER, token TEXT)")
-cur.execute("INSERT OR IGNORE INTO admins VALUES (?)", (OWNER_ID,))
+
+# Insert each owner ID individually
+for owner in OWNER_ID:
+    cur.execute("INSERT OR IGNORE INTO admins VALUES (?)", (owner,))
+
 db.commit()
 
 
