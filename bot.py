@@ -26,7 +26,7 @@ executor = ThreadPoolExecutor(max_workers=4)
 # ===================== CONFIG =====================
 API_ID = 24435985
 API_HASH = "0fec896446625478537e43906a4829f8"
-BOT_TOKEN = "7837694944:AAHnWyCDI_6Um1Na2Gb5f3NTXjtaJsvTbow"
+BOT_TOKEN = "7662286847:AAEwQ-bks3x5wt6VuAYrc2hqAmuPjfCM6lo"
 
 OWNER_ID = [6299192020,6693549185]
 BOT_USERNAME = "jfnfjnwslf_bot"
